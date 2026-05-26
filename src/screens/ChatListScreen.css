@@ -1,0 +1,167 @@
+.chatlist-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  background: var(--gray-bg);
+}
+
+.chatlist-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 50px 20px 14px;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-border);
+}
+
+.chatlist-header .back-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--gray-border);
+  background: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--dark-navy);
+}
+
+.chatlist-header .page-title {
+  flex: 1;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--dark-navy);
+}
+
+.chatlist-content {
+  flex: 1;
+  padding: 16px 20px;
+}
+
+.chatlist-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #f0f7ff;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.chatlist-info-icon {
+  font-size: 16px;
+}
+
+.chatlist-info-text {
+  font-size: 11px;
+  color: var(--blue-medium);
+  line-height: 1.4;
+}
+
+.chat-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: var(--white);
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  margin-bottom: 8px;
+  transition: all 0.2s;
+}
+
+.chat-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.chat-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.chat-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chat-online-dot {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 10px;
+  height: 10px;
+  background: var(--success);
+  border-radius: 50%;
+  border: 2px solid var(--white);
+}
+
+.chat-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.chat-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dark-navy);
+}
+
+.chat-time {
+  font-size: 11px;
+  color: var(--gray-text);
+}
+
+.chat-bottom-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chat-last-msg {
+  flex: 1;
+  font-size: 12px;
+  color: var(--gray-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chat-unread {
+  width: 18px;
+  height: 18px;
+  background: var(--blue-primary);
+  color: white;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.chatlist-empty-note {
+  text-align: center;
+  padding: 24px;
+}
+
+.chatlist-empty-note p {
+  font-size: 12px;
+  color: var(--gray-text);
+}

@@ -1,0 +1,265 @@
+.health-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  background: var(--gray-bg);
+}
+
+.health-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 20px 14px;
+  background: linear-gradient(135deg, #316599 0%, #51A8FF 100%);
+}
+
+.health-header .back-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: white;
+}
+
+.health-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: white;
+}
+
+.health-content {
+  flex: 1;
+  padding: 16px 20px;
+}
+
+.health-section {
+  margin-bottom: 20px;
+}
+
+.hs-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.hs-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dark-navy);
+  margin-bottom: 10px;
+}
+
+.hs-header .hs-title {
+  margin-bottom: 0;
+}
+
+.hs-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--success);
+  background: #dcfce7;
+  padding: 4px 10px;
+  border-radius: 10px;
+}
+
+/* Vitals Grid */
+.vitals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.vital-card {
+  background: var(--white);
+  border-radius: 14px;
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  border: 1px solid var(--gray-border);
+}
+
+.vital-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.vital-icon {
+  font-size: 16px;
+}
+
+.vital-trend {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.vital-value {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--dark-navy);
+}
+
+.vital-unit {
+  font-size: 10px;
+  color: var(--gray-text);
+}
+
+.vital-label {
+  font-size: 9px;
+  color: var(--gray-text);
+  text-transform: capitalize;
+  margin-top: 2px;
+}
+
+/* Steps */
+.steps-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid var(--gray-border);
+}
+
+.steps-visual {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+}
+
+.steps-ring {
+  width: 100%;
+  height: 100%;
+}
+
+.steps-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.steps-number {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--dark-navy);
+}
+
+.steps-goal {
+  font-size: 9px;
+  color: var(--gray-text);
+}
+
+.steps-info {
+  flex: 1;
+}
+
+.steps-percent {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--dark-navy);
+  margin-bottom: 4px;
+}
+
+.steps-remaining {
+  font-size: 12px;
+  color: var(--gray-text);
+}
+
+/* Medications */
+.meds-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.med-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: var(--white);
+  border-radius: 14px;
+  border: 1px solid var(--gray-border);
+  transition: all 0.2s;
+}
+
+.med-card.taken {
+  opacity: 0.7;
+}
+
+.med-indicator {
+  width: 4px;
+  height: 36px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.med-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.med-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--dark-navy);
+}
+
+.med-card.taken .med-name {
+  text-decoration: line-through;
+  color: var(--gray-text);
+}
+
+.med-details {
+  font-size: 11px;
+  color: var(--gray-text);
+}
+
+.med-time {
+  font-size: 11px;
+  color: var(--blue-primary);
+  font-weight: 500;
+}
+
+.med-check {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid var(--gray-border);
+  background: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.med-check.checked {
+  background: var(--success);
+  border-color: var(--success);
+}
+
+.med-check-empty {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--gray-border);
+}

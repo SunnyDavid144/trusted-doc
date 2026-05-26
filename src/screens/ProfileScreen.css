@@ -1,0 +1,162 @@
+.profile-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  background: var(--gray-bg);
+}
+
+.profile-header { position: relative; }
+
+.profile-cover {
+  height: 100px;
+  background: linear-gradient(145deg, #316599 0%, #51A8FF 50%, #7BC4FF 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-cover::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -10px;
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+}
+
+.profile-user-card {
+  background: var(--white);
+  margin: -36px 20px 0;
+  border-radius: 18px;
+  padding: 44px 18px 16px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.profile-user-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #51A8FF, #316599);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  top: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 4px solid var(--white);
+  box-shadow: 0 4px 12px rgba(81, 168, 255, 0.3);
+}
+
+.profile-user-name { font-size: 18px; font-weight: 700; color: var(--dark-navy); margin-bottom: 2px; }
+.profile-user-email { font-size: 12px; color: var(--gray-text); margin-bottom: 8px; }
+
+.profile-member-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  background: #fef3c7;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.profile-member-badge span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #92400e;
+}
+
+.profile-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 14px;
+  border-top: 1px solid var(--gray-border);
+}
+
+.profile-stat { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0 22px; }
+.profile-stat-value { font-size: 17px; font-weight: 700; color: var(--dark-navy); }
+.profile-stat-label { font-size: 10px; color: var(--gray-text); }
+.profile-stat-divider { width: 1px; height: 28px; background: var(--gray-border); }
+
+.profile-content { flex: 1; padding: 16px 20px; }
+.profile-section { margin-bottom: 20px; }
+.profile-section-title { font-size: 15px; font-weight: 700; color: var(--dark-navy); margin-bottom: 10px; }
+
+/* Saved Doctors */
+.saved-doctors-row { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 4px; }
+.saved-doctor-item { display: flex; flex-direction: column; align-items: center; gap: 5px; background: none; border: none; cursor: pointer; min-width: 56px; }
+.saved-doctor-avatar { width: 48px; height: 48px; border-radius: 50%; overflow: hidden; border: 2px solid var(--blue-light); transition: transform 0.2s; }
+.saved-doctor-item:hover .saved-doctor-avatar { transform: scale(1.08); }
+.saved-doctor-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.saved-doctor-name { font-size: 10px; font-weight: 500; color: var(--gray-text); }
+
+/* Menu */
+.profile-menu { background: var(--white); border-radius: 14px; overflow: hidden; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03); }
+
+.profile-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--gray-border);
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  transition: background 0.2s;
+}
+.profile-menu-item:last-child { border-bottom: none; }
+.profile-menu-item:hover { background: var(--gray-bg); }
+
+.menu-item-icon {
+  font-size: 16px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gray-bg);
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.menu-item-content { flex: 1; }
+.menu-item-label { display: block; font-size: 13px; font-weight: 500; color: var(--dark-navy); }
+.menu-item-desc { display: block; font-size: 10px; color: var(--gray-text); margin-top: 1px; }
+.menu-item-arrow { color: var(--gray-text); flex-shrink: 0; }
+
+/* Footer */
+.profile-footer { text-align: center; padding-bottom: 12px; }
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: background 0.2s;
+}
+.logout-btn:hover { background: #fecaca; }
+
+.app-version {
+  font-size: 10px;
+  color: var(--gray-text);
+}

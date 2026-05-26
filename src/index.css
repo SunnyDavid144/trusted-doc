@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue-primary: #51A8FF;
+  --blue-hover: #3d96f0;
+  --dark-navy: #09121C;
+  --blue-light: #D4E9FF;
+  --blue-medium: #316599;
+  --blue-dark: #142A40;
+  --white: #ffffff;
+  --gray-light: #f5f7fa;
+  --gray-bg: #f8fafc;
+  --gray-text: #8e9bab;
+  --gray-border: #f0f2f5;
+  --star-gold: #FFB800;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+  background-color: #1c1c1e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image: 
+    radial-gradient(ellipse at 30% 20%, rgba(81, 168, 255, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 80%, rgba(49, 101, 153, 0.06) 0%, transparent 50%);
+}
+
+/* iPhone frame wrapper */
+.iphone-frame {
+  position: relative;
+  /* Scale down to fit viewport nicely */
+  transform: scale(0.88);
+  transform-origin: center center;
+}
+
+/* Volume buttons (left side) */
+.iphone-frame::before {
+  content: '';
+  position: absolute;
+  top: 170px;
+  left: -2px;
+  width: 3px;
+  height: 30px;
+  background: #2a2a2a;
+  border-radius: 2px 0 0 2px;
+  box-shadow: 
+    0 40px 0 #2a2a2a,
+    0 -46px 0 0 #2a2a2a;
+  z-index: 1;
+}
+
+/* Silent switch (left side, top) */
+.iphone-frame::after {
+  content: '';
+  position: absolute;
+  top: 108px;
+  left: -2px;
+  width: 3px;
+  height: 18px;
+  background: #2a2a2a;
+  border-radius: 2px 0 0 2px;
+  z-index: 1;
+}
+
+#root {
+  width: 393px;
+  height: 852px;
+  background: var(--white);
+  border-radius: 50px;
+  overflow: hidden;
+  position: relative;
+  border: 8px solid #1a1a1a;
+  box-shadow: 
+    0 0 0 2px #333,
+    0 0 0 3px #1a1a1a,
+    inset 0 0 0 1px #000,
+    0 25px 70px rgba(0, 0, 0, 0.3),
+    0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* iPhone Dynamic Island */
+#root::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 126px;
+  height: 34px;
+  background: #000;
+  border-radius: 18px;
+  z-index: 9999;
+}
+
+/* Side button (power) */
+#root::after {
+  content: '';
+  position: absolute;
+  top: 150px;
+  right: -12px;
+  width: 3px;
+  height: 64px;
+  background: #2a2a2a;
+  border-radius: 0 2px 2px 0;
+  z-index: 9999;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 0px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus styles for accessibility */
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--blue-primary);
+  outline-offset: 2px;
+}
+
+/* Disable text selection on interactive elements */
+button, .nav-item, .category-item, .doctor-card {
+  -webkit-user-select: none;
+  user-select: none;
+}
